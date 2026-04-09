@@ -61,3 +61,26 @@ button {
     padding: 14px 18px;
     color: #555;
 }
+
+.mensaje {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15 px;
+    font-weight: bold;
+}
+
+.mensaje.sucess {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
